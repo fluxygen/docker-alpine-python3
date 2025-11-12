@@ -1,0 +1,5 @@
+# These errors are ignored as fixing them might cause endesired behaviour when creating the image.
+ignored:
+  - DL3013
+  - DL3018
+  
